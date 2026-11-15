@@ -78,7 +78,7 @@ Deployment is done via Docker. The goal is to deploy the HiFi simulator **CARLA*
 
 > The structure is important, as Docker Compose builds images from within these folders.
 
-Clone Autoware Mini into the `AUTOWARE_MINI` folder from the [Autoware Mini repo]([https://github.com/UT-ADL/autoware_mini](https://github.com/ast-fortiss-tum/topic1-autoware-mini). Then:
+Clone Autoware Mini into the `AUTOWARE_MINI` folder from the [Autoware Mini repo](https://github.com/ast-fortiss-tum/topic1-autoware-mini). Then:
 
 1. Download [Tartu.tar.gz](https://drive.google.com/file/d/10CHEOjHyiLJgD13g6WwDZ2_AWoLasG2F/view?usp=share_link) and place it inside the `carlar0_9_13/` folder.
 2. Download [CARLA 0.9.13](https://carla-releases.s3.eu-west-3.amazonaws.com/Linux/CARLA_0.9.13.tar.gz), extract the `PythonAPI` folder, and place it inside `autoware_mini/CARLA_ROOT/`.
